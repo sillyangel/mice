@@ -129,12 +129,12 @@ export function Menu({ toggleSidebar, isSidebarVisible, toggleStatusBar, isStatu
             Commit: {process.env.NEXT_PUBLIC_COMMIT_SHA || 'unknown'}
           </span>
           <span className="text-xs text-muted-foreground">Copyright © {new Date().getFullYear()} <a
-            href="https://github.com/sillyangel"
+            href="https://github.com/meowisc"
             target="_blank"
             rel="noreferrer"
             className="underline"
           >
-           sillyangel
+           meowisc
           </a></span>
           
         </div>

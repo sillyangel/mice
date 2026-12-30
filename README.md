@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/sillyangel/mice/blob/main/public/icon-512.png?raw=true" alt="Mice Logo" width="120" />
+  <img src="https://github.com/meowisc/mice/blob/main/public/icon-512.png?raw=true" alt="Mice Logo" width="120" />
 </p>
 <h1 align="center"><strong>Mice | Navidrome Client</strong></h1>
 
@@ -21,7 +21,7 @@ This is a "Modern" Navidrome (or Subsonic) client built with [Next.js](https://n
 <!-- - **Playlist Management** - Create and manage playlists -->
 
 ### Preview
-![preview](https://github.com/sillyangel/mice/blob/main/public/home-preview.png?raw=true)
+![preview](https://github.com/meowisc/mice/blob/main/public/home-preview.png?raw=true)
 
 ## Quick Start
 
@@ -34,7 +34,7 @@ This is a "Modern" Navidrome (or Subsonic) client built with [Next.js](https://n
 1. **Clone and install the required dependencies**
 
 ```bash
-git clone https://github.com/sillyangel/mice.git
+git clone https://github.com/meowisc/mice.git
 cd mice/
 pnpm install
 

@@ -7,7 +7,7 @@
 
 // Define the User-Agent string as per MusicBrainz API guidelines
 // https://musicbrainz.org/doc/MusicBrainz_API/Rate_Limiting#User-Agent
-const USER_AGENT = 'mice/1.0.0 (https://github.com/sillyangel/mice)';
+const USER_AGENT = 'mice/1.0.0 (https://github.com/meowisc/mice)';
 
 // Base URL for MusicBrainz API
 const API_BASE_URL = 'https://musicbrainz.org/ws/2';
